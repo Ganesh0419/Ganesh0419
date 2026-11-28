@@ -1,25 +1,24 @@
-<svg viewBox="0 0 900 104" width="100%" xmlns="http://www.w3.org/2000/svg">
+<svg viewBox="0 0 900 100" width="100%" xmlns="http://www.w3.org/2000/svg">
   <defs>
-    <linearGradient id="fStudio" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#09090b" />
-      <stop offset="50%" stop-color="#0e0c16" />
-      <stop offset="100%" stop-color="#090d0c" />
+    <linearGradient id="fBg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#07080d" />
+      <stop offset="50%" stop-color="#140d26" />
+      <stop offset="100%" stop-color="#071312" />
     </linearGradient>
-    <linearGradient id="fSweep" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#8b5cf6" stop-opacity="0" />
-      <stop offset="50%" stop-color="#10b981" stop-opacity="0.7" />
-      <stop offset="100%" stop-color="#8b5cf6" stop-opacity="0" />
+    <linearGradient id="fLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#a855f7" />
+      <stop offset="50%" stop-color="#00e5ff" />
+      <stop offset="100%" stop-color="#00ff88" />
     </linearGradient>
   </defs>
 
-  <rect width="900" height="104" rx="14" fill="url(#fStudio)" />
-  <rect x="0.5" y="0.5" width="899" height="103" rx="13.5" fill="none" stroke="#27272a" stroke-width="1" />
-  <rect x="200" y="0.5" width="500" height="1.5" fill="url(#fSweep)" />
+  <rect width="900" height="100" rx="14" fill="url(#fBg)" />
+  <rect x="1" y="1" width="898" height="98" rx="13" fill="none" stroke="url(#fLine)" stroke-opacity="0.3" stroke-width="1" />
 
-  <text x="450" y="46" text-anchor="middle" fill="#fafafa" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" letter-spacing="6">
-    VENI VIDI VICI
+  <text x="450" y="46" text-anchor="middle" fill="#ffffff" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="18" font-weight="700" letter-spacing="4">
+    VENI VIDI VICI 🌙🍁
   </text>
-  <text x="450" y="72" text-anchor="middle" fill="#71717a" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" letter-spacing="1.6">
-    ENGINEERED IN NASHIK  •  GANESH TAYADE  •  2026
+  <text x="450" y="72" text-anchor="middle" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" letter-spacing="1.2">
+    END OF REEL • THANKS FOR WATCHING — GANESH0419
   </text>
 </svg>
